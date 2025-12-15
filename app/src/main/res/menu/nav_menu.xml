@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:title="Tools">
+        <menu>
+            <item
+                android:id="@+id/nav_merge"
+                android:title="Merge Files"
+                android:icon="@drawable/ic_file" />
+            <item
+                android:id="@+id/nav_resize"
+                android:title="Resize File"
+                android:icon="@drawable/ic_file" />
+            <item
+                android:id="@+id/nav_convert"
+                android:title="Convert to PDF"
+                android:icon="@drawable/ic_file" />
+        </menu>
+    </item>
+
+    <item android:title="Files">
+        <menu>
+            <item
+                android:id="@+id/nav_about"
+                android:title="About"
+                android:icon="@drawable/ic_file" />
+            <item
+                android:id="@+id/nav_privacy_policy"
+                android:title="Privacy Policy"
+                android:icon="@drawable/ic_file" />
+        </menu>
+    </item>
+
+    <item
+        android:id="@+id/nav_version"
+        android:title="Version 1.0"
+        android:enabled="false"
+        android:icon="@drawable/ic_file" />
+</menu>

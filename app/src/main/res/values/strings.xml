@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Document</string>
+    <string name="action_outline">Outline</string>
+    <string name="mode_one_page">One Page</string>
+    <string name="mode_continuous">Continuous</string>
+    <string name="error_no_file_path">Error: No file path provided</string>
+    <string name="error_invalid_page">Invalid page number</string>
+
+    <!-- MainActivity -->
+    <string name="permission_msg">On Android 11+, this app requires \'All Files Access\' to scan your device for PDF files. This permission must be granted in System Settings.</string>
+    <string name="no_pdf_found">No PDF folders found on device.</string>
+    <string name="title_delete_folder">Delete Folder</string>
+    <string name="msg_delete_folder">Are you sure you want to delete \'%1$s\' and all its contents?</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="title_rename_folder">Rename Folder</string>
+    <string name="action_rename">Rename</string>
+    <string name="msg_folder_renamed">Folder renamed</string>
+    <string name="error_rename_folder">Failed to rename folder</string>
+    <string name="title_folder_path">Folder Path</string>
+    <string name="action_ok">OK</string>
+    <string name="msg_folder_deleted">Folder deleted</string>
+    <string name="error_delete_folder">Failed to delete folder</string>
+    <string name="title_permission_required">Permission Required</string>
+    <string name="action_settings">Go to Settings</string>
+
+    <!-- OutlineActivity -->
+    <string name="action_done">Done</string>
+    <string name="action_edit">Edit</string>
+    <string name="msg_changes_saved">Changes saved</string>
+    <string name="error_save_changes">Failed to save changes</string>
+    <string name="title_discard_changes">Discard Changes?</string>
+    <string name="msg_discard_changes">You have unsaved changes. Are you sure you want to exit without saving?</string>
+    <string name="action_discard">Discard</string>
+    <string name="error_load_outline">Failed to load outline</string>
+    <string name="title_add_bookmark">Add New Bookmark</string>
+    <string name="action_add">Add</string>
+    <string name="msg_bookmark_added">Bookmark added</string>
+    <string name="error_add_bookmark">Failed to add bookmark</string>
+    <string name="title_add_sub_bookmark">Add Sub-Bookmark to \'%1$s\'</string>
+    <string name="msg_sub_bookmark_added">Sub-bookmark added</string>
+    <string name="error_add_sub_bookmark">Failed to add sub-bookmark</string>
+    <string name="title_edit_bookmark">Edit Bookmark Title</string>
+    <string name="action_save">Save</string>
+    <string name="msg_bookmark_updated">Bookmark updated</string>
+    <string name="error_update_bookmark">Failed to update bookmark</string>
+    <string name="title_delete_bookmark">Delete Bookmark</string>
+    <string name="msg_delete_bookmark">Are you sure you want to delete \'%1$s\'?</string>
+    <string name="msg_bookmark_deleted">Bookmark deleted</string>
+    <string name="error_delete_bookmark">Failed to delete bookmark</string>
+    <string name="msg_moved_up">Moved Up</string>
+    <string name="error_move_up">Cannot Move Up</string>
+    <string name="msg_moved_down">Moved Down</string>
+    <string name="error_move_down">Cannot Move Down</string>
+    <string name="error_prepare_edit">Failed to prepare for editing</string>
+    <string name="table_of_contents">Table of Contents</string>
+    <string name="page_number_format">p. %1$d</string>
+    
+    <!-- AllPagesActivity -->
+    <string name="action_all_page">All Page</string>
+    <string name="action_all_pages">All Page</string>
+    <string name="msg_pages_deleted">Pages deleted successfully</string>
+    <string name="msg_file_saved">File saved successfully</string>
+    <string name="error_save_file">Failed to save file</string>
+
+    <!-- General/Dialogs -->
+    <string name="delete_title">Delete File</string>
+    <string name="delete_message">Are you sure you want to delete \'%1$s\'?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="rename_title">Rename File</string>
+    <string name="cancel">Cancel</string>
+    <string name="new_folder">New Folder</string>
+
+    <!-- ResizeFileActivity -->
+    <string name="selected_file_format">Selected: %1$s</string>
+    <string name="resizing">Resizing...</string>
+    <string name="resize">Resize</string>
+    <string name="msg_select_file_first">Please select a file first</string>
+    <string name="msg_enter_target_size">Please enter target size</string>
+    <string name="msg_invalid_target_size">Invalid target size</string>
+    <string name="msg_saved_format">Saved: %1$s (%2$dKB)</string>
+    <string name="error_format">Error: %1$s</string>
+    <string name="default_filename">unknown.pdf</string>
+
+    <string name="version_template">Version %1$s</string>
+    <string name="default_version">1.0</string>
+</resources>

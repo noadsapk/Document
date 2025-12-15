@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Warm Colors -->
+    <color name="warm_primary">#FF5722</color>
+    <color name="warm_primary_dark">#E64A19</color>
+    <color name="warm_accent">#FFC107</color>
+    <color name="white">#FFFFFF</color>
+</resources>
